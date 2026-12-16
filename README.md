@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.svg" width="128" alt="Ketum icon">
+  <img src="https://raw.githubusercontent.com/QuantumPizza759/Ketum/f017fe60d946494168f122a7bf33d9f823318c49/key-icon-vector-02%20(1).svg" width="128" alt="Ketum icon">
 </p>
 
 <h1 align="center">Ketum</h1>
